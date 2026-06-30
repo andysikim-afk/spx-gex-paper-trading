@@ -1,0 +1,12 @@
+.env
+*.csv
+*.log
+*.pkl
+*.pickle
+__pycache__/
+*.pyc
+paper_trade_state.json
+cache/
+logs/
+*.bak*
+venv/

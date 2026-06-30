@@ -1,0 +1,13 @@
+[Unit]
+Description=SPX GEX Paper Mailer v4
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/gex/spx_gex_paper_v4
+ExecStart=/opt/gex/spx_gex_paper_v4/venv/bin/python gex_mailer.py --update
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

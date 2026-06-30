@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+python-dotenv
+tastytrade
+pandas_market_calendars
+requests
