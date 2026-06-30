@@ -1,0 +1,13 @@
+[Unit]
+Description=SPX GEX Paper Dashboard v5
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/gex/spx_pro_suite
+ExecStart=/opt/gex/venv/bin/streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+logs/
+cache/
+*.pkl
+*.pickle
+paper_trade_state.json
+*.bak
+*.bak_*
+.DS_Store
+trace_history.jsonl
